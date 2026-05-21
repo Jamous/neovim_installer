@@ -21,7 +21,7 @@ fi
 
 #Copy nvim and config to system
 cp $VERSION ~/.local/bin/nvim
-mkdir -p ~/.config/nvim
+cp -r nvim ~/.config/nvim
 
 #Test install
 echo 'Testing install'
